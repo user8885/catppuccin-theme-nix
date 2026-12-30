@@ -1,12 +1,12 @@
 [Desktop Entry]
 Type=X-GNOME-Metatheme
-Name=Catppuccin-Pink-Dark
+Name=Catppuccin-Flamingo-Dark
 Comment=An Flat Gtk+ theme based on Elegant Design
 Encoding=UTF-8
 
 [X-GNOME-Metatheme]
-GtkTheme=Catppuccin-Pink-Dark
-MetacityTheme=Catppuccin-Pink-Dark
+GtkTheme=Catppuccin-Flamingo-Dark
+MetacityTheme=Catppuccin-Famingo-Dark
 IconTheme=Tela-circle-Dark
 CursorTheme=Catppuccin-cursors
 ButtonLayout=close,minimize,maximize:menu
