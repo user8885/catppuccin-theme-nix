@@ -6,9 +6,9 @@ stdenv.mkDerivation {
     pname = "catppuccin-theme";
     version = "0.1";
     
-    src = ./share;
+    src = ./src;
 
     installPhase = ''
-    ./build.sh
+    source build.bash
     '';
 }

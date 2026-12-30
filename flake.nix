@@ -25,12 +25,12 @@
           pkgs = nixpkgs.legacyPackages.${system};
         in
         {
-          default = pkgs.callPackage ./theme.nix { };
+          default = pkgs.callPackage ./build.nix { };
         }
       );
 
       overlays.default = final: prev: {
-        catppuccin-theme = final.callPackage ./theme.nix { };
+        catppuccin-theme = final.callPackage ./build.nix { };
       };
 
       #homeManagerModules.default = import ./nix/home-module.nix;
