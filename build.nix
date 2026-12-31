@@ -9,6 +9,6 @@ stdenv.mkDerivation {
     src = ./src;
 
     installPhase = ''
-    source build.bash
+    source install.bash
     '';
 }
